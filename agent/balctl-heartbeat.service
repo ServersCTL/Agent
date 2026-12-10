@@ -1,0 +1,23 @@
+[Unit]
+Description=Balctl heartbeat agent (enrollment secret â†’ control plane)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+StartLimitBurst=0
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/balctl/agent.env
+ExecStart=/usr/bin/python3 /usr/local/bin/balctl_heartbeat.py
+Restart=always
+RestartSec=5
+TimeoutStopSec=20
+KillMode=process
+KillSignal=SIGTERM
+
+# Hardening (optional; relax if something breaks on your distro)
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

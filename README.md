@@ -15,7 +15,13 @@ Optional: if you already use GitHub, you may also open an issue on **[GitHub Iss
 1. Create a pool and enroll the server from the ServersCTL panel.
 2. Run the install command shown on the member **Agent** tab.
 
-Official production builds are distributed from the ServersCTL CDN (`download.serversctl.com`), not from this repository. Source here is published for transparency and issue tracking; sync may lag slightly behind the CDN during releases.
+The ServersCTL CDN supplies the agent for panel enrollment and automatic updates.
+
+## Releases and source
+
+The current production version is **1.1.436**. [The GitHub release](https://github.com/ServersCTL/Agent/releases/tag/v1.1.436) includes the original signed ZIP, its SHA-256 checksum and release notes.
+
+The [agent directory](agent/) contains the files from that exact production ZIP, including the signed file manifest and both public verification keys. Use the install command supplied by ServersCTL when enrolling a server.
 
 ## Repository policy
 
