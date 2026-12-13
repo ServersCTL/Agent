@@ -19,7 +19,7 @@ The ServersCTL CDN supplies the agent for panel enrollment and automatic updates
 
 ## Releases and source
 
-The current production version is **1.1.436**. [The GitHub release](https://github.com/ServersCTL/Agent/releases/tag/v1.1.436) includes the original signed ZIP, its SHA-256 checksum and release notes.
+The current production version is **1.1.437**. [The GitHub release](https://github.com/ServersCTL/Agent/releases/tag/v1.1.437) includes the original signed ZIP, its SHA-256 checksum and release notes.
 
 The [agent directory](agent/) contains the files from that exact production ZIP, including the signed file manifest and both public verification keys. Use the install command supplied by ServersCTL when enrolling a server.
 
